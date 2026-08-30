@@ -1,12 +1,12 @@
 # Dhruv Shingala
 
-Electronics & VLSI Engineering student passionate about digital design, hardware description languages (Verilog/VHDL), physical layout design flow, TCAD semiconductor process simulations, and low-level embedded systems programming.
+Electronics & VLSI Engineering student specializing in **Digital Design** (HDL modeling, digital microarchitecture, and FPGA simulation), with a strong interest in computer architecture, low-level embedded hardware automation, and digital verification systems.
 
 ---
 
 ## 🛠️ Technical Skill Set
 
-- **Hardware Description & Digital Design**: Verilog RTL, VHDL, Custom Instruction Set Architectures (ISA), CPU datapath & control logic design.
+- **Hardware Description & Digital Design**: Verilog RTL, VHDL, Custom Instruction Set Architectures (ISA), CPU datapath & control logic design, and digital verification.
 - **VLSI CAD Flow**: Schematic capture, custom layout design, physical verification (DRC, LVS) using Assura & PVS, and parasitic RC extraction (QRC) via Cadence Virtuoso.
 - **Semiconductor Process Simulation**: 3D process integrations, photolithography mask layouts, STI (Shallow Trench Isolation) fabrication modeling via Coventor SEMulator3D.
 - **Embedded & IoT Engineering**: C/C++ programming, ESP32/Arduino microcontrollers, sensor integration (ultrasonic HC-SR04/JSN-SR04M, IR reflectance sensors), H-Bridge motor drivers (TB6612FNG), PID control loops.
@@ -22,20 +22,20 @@ Electronics & VLSI Engineering student passionate about digital design, hardware
 *   **[CUSTOM-CPU](https://github.com/DHRUV7044/CUSTOM-CPU)**: A custom-designed 16-bit processor architecture modeled in the **Digital** logic simulator. Features modular ALU modules (Adder, Comparator, Multiplier, Divider, Shifter, Logic Core), Register File (`REG V1`), Instruction/Data memory addressing, and custom Instruction Set Architecture (ISA).
 *   **[CUSTOM_CPU_KBD_V1](https://github.com/DHRUV7044/CUSTOM_CPU_KBD_V1)**: Collaborative custom 16-bit processor logic design. Served as technical mentor, coordinating datapath buses and supervising the integration of modular sub-circuits (ALU, Program Counter, register file).
 *   **[Shingala-Dhruv.-U24EV057](https://github.com/DHRUV7044/Shingala-Dhruv.-U24EV057)**: A collection of Verilog RTL assignments including combinational circuits (Array/Booth multipliers, encoders, decoders, multiplexers) and sequential machines (universal shift registers, barrel shifters, sequence detectors, traffic light controller FSMs, elevator controllers, 16x16 register files, LUT RAM arrays) simulated with `iverilog` + `gtkwave`.
-*   **[hdl_cao](https://github.com/DHRUV7044/hdl_cao)**: VHDL implementation of arithmetic units (Carry Save Adders, Ripple Carry Adders, Half/Full adders, 7x9 array multipliers) simulated in Xilinx Vivado environments.
-*   **[CAO_lab](https://github.com/DHRUV7044/CAO_lab)**: Xilinx Vivado projects containing VHDL source and testbench files for basic adder logic.
+*   **[LINE-FOLLOWER](https://github.com/DHRUV7044/LINE-FOLLOWER)**: Team robotic project. Responsible for hardware schematic design, power routing, and sensor placement mapping for an Arduino-based autonomous robot utilizing 5x IR sensors, H-Bridge drivers, and a PID control loop.
 
-### 2. VLSI Physical Design & Process Engineering
+### 2. Academic Lab Coursework & Synchronizers
 
-*   **[VD_lab](https://github.com/DHRUV7044/VD_lab)**: Complete Cadence Virtuoso IC design workflow. Catalogs schematic entry, layout matching design rules, physical verification (DRC & LVS via Assura/PVS), and parasitic extraction using Quantus QRC comparing post-layout RC parasitics vs. ideal schematic waveforms.
-*   **[Sit-lab](https://github.com/DHRUV7044/Sit-lab)**: Semiconductor fabrication process simulation using Coventor SEMulator3D. Details STI (Shallow Trench Isolation) process recipes (VPROC) and mask layers (CAT), alongside planar CMOS process integration flows.
+*   **[VD_lab](https://github.com/DHRUV7044/VD_lab)**: VLSI Design Lab file sync repository. Used to transfer Cadence Virtuoso layouts and physical verification logs (DRC/LVS via Assura/PVS, and Quantus QRC post-layout extraction) from laboratory workstations to a laptop.
+*   **[Sit-lab](https://github.com/DHRUV7044/Sit-lab)**: Semiconductor Technology simulation coursework. Used to sync photolithography mask designs and CMOS process integration flows modeled in Coventor SEMulator3D.
+*   **[hdl_cao](https://github.com/DHRUV7044/hdl_cao)**: HDL Computer Architecture & Organization coursework repository. Syncs VHDL implementations of logic arithmetic units (adders, multipliers) and Vivado project configurations.
+*   **[CAO_lab](https://github.com/DHRUV7044/CAO_lab)**: CAO Lab project files synchronizer. Syncs basic Vivado workspaces for adder designs.
 
 ### 3. Embedded Systems & IoT
 
 *   **[water_level_data_feTCH](https://github.com/DHRUV7044/water_level_data_feTCH)**: Wireless IoT water level monitoring system. Includes ESP32 firmware reading ultrasonic sensors (HC-SR04/JSN-SR04M) and serving live JSON data over Wi-Fi, paired with an Android TV overlay application written in Kotlin (MVVM, Retrofit, overlay services) showing horizontal bars over TV screens.
 *   **[laptop_ssh_checker](https://github.com/DHRUV7044/laptop_ssh_checker)** & **[ssh_monitor](https://github.com/DHRUV7044/ssh_monitor)**: C-based Linux daemon using Netlink routing sockets for event-driven network interface changes, UDP socket connect query for local IP routing, and automatic git commits publishing status to a static client-side dashboard hosted on GitHub Pages.
 *   **[cadence-monitor-agent](https://github.com/DHRUV7044/cadence-monitor-agent)** & **[cadence-monitor](https://github.com/DHRUV7044/cadence-monitor)**: Python licensing checking script automating server console menu logins via `pexpect` to check Virtuoso instance logs, paired with an HTML/JS dashboard displaying SVNIT VLSI laboratory license states.
-*   **[LINE-FOLLOWER](https://github.com/DHRUV7044/LINE-FOLLOWER)**: Team robotic project. Responsible for hardware schematic design, power routing, and sensor placement mapping for an Arduino-based autonomous robot utilizing 5x IR sensors, H-Bridge drivers, and a PID control loop.
 
 ### 4. Utilities & Developer Tools
 
@@ -49,8 +49,8 @@ Electronics & VLSI Engineering student passionate about digital design, hardware
 
 ## 🌐 Web Dashboards & Hub
 
-*   **[Central Landing Hub](https://DHRUV7044.github.io/)**: Gateway routing to the Portfolio, Cadence Status Monitor, SSH Monitor, and Machine Communication Tester.
-*   **[Personal Portfolio Page](https://DHRUV7044.github.io/Portfolio/)**: Showcase of projects and skills in a responsive, glassmorphic layout.
+- **[Central Landing Hub](https://DHRUV7044.github.io/)**: Gateway routing to the Portfolio, Cadence Status Monitor, SSH Monitor, and Machine Communication Tester.
+- **[Personal Portfolio Page](https://DHRUV7044.github.io/Portfolio/)**: Showcase of projects and skills in a responsive, glassmorphic layout.
 
 ---
 
