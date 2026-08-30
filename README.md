@@ -1,27 +1,61 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Hardware–software co-design projects: RISC-V based CPU/vector coprocessor experiments, Verilog RTL modules, and embedded robotics using ESP32/STM32 with real sensors and motors (not simulations-only toys).<br><br>👯 I’m looking to collaborate on<br>Low-level systems projects: CPU/microarchitecture design, digital logic (adders, multipliers, pipelines), embedded firmware, robotics control systems, and Linux-based tooling.<br><br>🤝 I’m looking for help with<br>Advanced computer architecture (RISC-V extensions, privilege levels), timing closure in RTL, hardware debugging strategies, and turning prototypes into reliable physical systems.<br><br>🌱 I’m currently learning<br>RISC-V ISA in depth, Verilog/SystemVerilog, digital design optimization, Linux internals, toolchains, and practical robotics sensors (IMU, encoders, distance sensing).<br><br>💬 Ask me about<br>C programming, pointers and memory, Verilog RTL design, Linux dual-boot/GRUB, embedded systems, ESP32/STM32, robotics simulators vs real hardware, and debugging things that “should work but don’t”.<br><br>⚡ Fun fact<br>I trust logic analyzers, datasheets, and source code more than tutorials—and I don’t believe a system works until it works on real hardware.
+# Dhruv Shingala
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dhruv.m.shingala) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Dhruv shingala) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhruve.shingala@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=DHRUV7044&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=DHRUV7044&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DHRUV7044&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=DHRUV7044&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=DHRUV7044&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Electronics & VLSI Engineering student passionate about digital design, hardware description languages (Verilog/VHDL), physical layout design flow, TCAD semiconductor process simulations, and low-level embedded systems programming.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=DHRUV7044&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Technical Skill Set
+
+- **Hardware Description & Digital Design**: Verilog RTL, VHDL, Custom Instruction Set Architectures (ISA), CPU datapath & control logic design.
+- **VLSI CAD Flow**: Schematic capture, custom layout design, physical verification (DRC, LVS) using Assura & PVS, and parasitic RC extraction (QRC) via Cadence Virtuoso.
+- **Semiconductor Process Simulation**: 3D process integrations, photolithography mask layouts, STI (Shallow Trench Isolation) fabrication modeling via Coventor SEMulator3D.
+- **Embedded & IoT Engineering**: C/C++ programming, ESP32/Arduino microcontrollers, sensor integration (ultrasonic HC-SR04/JSN-SR04M, IR reflectance sensors), H-Bridge motor drivers (TB6612FNG), PID control loops.
+- **Systems & Automation**: Event-driven C programming (Linux Netlink sockets, `poll()` interface), terminal shell scripts, CLI tool execution wrappers, terminal automation via Python `pexpect`, CI/CD build scripts.
+- **Software & Frontend Development**: Python, Kotlin (Android MVVM + Retrofit), Vanilla HTML/CSS/JS, GNOME Shell extension development.
+
+---
+
+## 💻 Projects Portfolio
+
+### 1. Digital Logic & Processor Architecture
+
+*   **[CUSTOM-CPU](https://github.com/DHRUV7044/CUSTOM-CPU)**: A custom-designed 16-bit processor architecture modeled in the **Digital** logic simulator. Features modular ALU modules (Adder, Comparator, Multiplier, Divider, Shifter, Logic Core), Register File (`REG V1`), Instruction/Data memory addressing, and custom Instruction Set Architecture (ISA).
+*   **[CUSTOM_CPU_KBD_V1](https://github.com/DHRUV7044/CUSTOM_CPU_KBD_V1)**: Collaborative custom 16-bit processor logic design. Served as technical mentor, coordinating datapath buses and supervising the integration of modular sub-circuits (ALU, Program Counter, register file).
+*   **[Shingala-Dhruv.-U24EV057](https://github.com/DHRUV7044/Shingala-Dhruv.-U24EV057)**: A collection of Verilog RTL assignments including combinational circuits (Array/Booth multipliers, encoders, decoders, multiplexers) and sequential machines (universal shift registers, barrel shifters, sequence detectors, traffic light controller FSMs, elevator controllers, 16x16 register files, LUT RAM arrays) simulated with `iverilog` + `gtkwave`.
+*   **[hdl_cao](https://github.com/DHRUV7044/hdl_cao)**: VHDL implementation of arithmetic units (Carry Save Adders, Ripple Carry Adders, Half/Full adders, 7x9 array multipliers) simulated in Xilinx Vivado environments.
+*   **[CAO_lab](https://github.com/DHRUV7044/CAO_lab)**: Xilinx Vivado projects containing VHDL source and testbench files for basic adder logic.
+
+### 2. VLSI Physical Design & Process Engineering
+
+*   **[VD_lab](https://github.com/DHRUV7044/VD_lab)**: Complete Cadence Virtuoso IC design workflow. Catalogs schematic entry, layout matching design rules, physical verification (DRC & LVS via Assura/PVS), and parasitic extraction using Quantus QRC comparing post-layout RC parasitics vs. ideal schematic waveforms.
+*   **[Sit-lab](https://github.com/DHRUV7044/Sit-lab)**: Semiconductor fabrication process simulation using Coventor SEMulator3D. Details STI (Shallow Trench Isolation) process recipes (VPROC) and mask layers (CAT), alongside planar CMOS process integration flows.
+
+### 3. Embedded Systems & IoT
+
+*   **[water_level_data_feTCH](https://github.com/DHRUV7044/water_level_data_feTCH)**: Wireless IoT water level monitoring system. Includes ESP32 firmware reading ultrasonic sensors (HC-SR04/JSN-SR04M) and serving live JSON data over Wi-Fi, paired with an Android TV overlay application written in Kotlin (MVVM, Retrofit, overlay services) showing horizontal bars over TV screens.
+*   **[laptop_ssh_checker](https://github.com/DHRUV7044/laptop_ssh_checker)** & **[ssh_monitor](https://github.com/DHRUV7044/ssh_monitor)**: C-based Linux daemon using Netlink routing sockets for event-driven network interface changes, UDP socket connect query for local IP routing, and automatic git commits publishing status to a static client-side dashboard hosted on GitHub Pages.
+*   **[cadence-monitor-agent](https://github.com/DHRUV7044/cadence-monitor-agent)** & **[cadence-monitor](https://github.com/DHRUV7044/cadence-monitor)**: Python licensing checking script automating server console menu logins via `pexpect` to check Virtuoso instance logs, paired with an HTML/JS dashboard displaying SVNIT VLSI laboratory license states.
+*   **[LINE-FOLLOWER](https://github.com/DHRUV7044/LINE-FOLLOWER)**: Team robotic project. Responsible for hardware schematic design, power routing, and sensor placement mapping for an Arduino-based autonomous robot utilizing 5x IR sensors, H-Bridge drivers, and a PID control loop.
+
+### 4. Utilities & Developer Tools
+
+*   **[dhruv-tool-set](https://github.com/DHRUV7044/dhruv-tool-set)**: A terminal-based command-line menu launcher written in Python, designed to organize execution paths for compiler scripts (GCC, ESP-IDF), logic analyzers (PulseView/Sigrok), terminal emulators, and IDEs.
+*   **[BuildPilot](https://github.com/DHRUV7044/BuildPilot)**: Python-based build automation tool for .NET MAUI / Android / desktop compilation, managing backups rotations and GitHub Release deployments.
+*   **[nettrack](https://github.com/DHRUV7044/nettrack)**: Customizable GNOME Shell 46 panel extension displaying real-time upload/download speeds, memory usage, CPU status, and system metrics.
+*   **[vd_file_generator](https://github.com/DHRUV7044/vd_file_generator)**: Web report editor with LaTeX equation support (MathJax), editable observation grid tables, base64 image drag-drop encoding, and print stylesheet optimization to generate structured VLSI lab records.
+*   **[machine-communication-test](https://github.com/DHRUV7044/machine-communication-test)**: Web dashboard communication experiment using Vercel serverless function backend (`api/messages.js`) to read and write database payloads directly to a GitHub JSON repository storage.
+
+---
+
+## 🌐 Web Dashboards & Hub
+
+*   **[Central Landing Hub](https://DHRUV7044.github.io/)**: Gateway routing to the Portfolio, Cadence Status Monitor, SSH Monitor, and Machine Communication Tester.
+*   **[Personal Portfolio Page](https://DHRUV7044.github.io/Portfolio/)**: Showcase of projects and skills in a responsive, glassmorphic layout.
+
+---
+
+## 📬 Contact Information
+
+- **LinkedIn**: [Dhruv Shingala](https://linkedin.com/in/Dhruv%20shingala)
+- **Instagram**: [@dhruv.m.shingala](https://instagram.com/dhruv.m.shingala)
+- **Email**: [dhruve.shingala@gmail.com](mailto:dhruve.shingala@gmail.com)
